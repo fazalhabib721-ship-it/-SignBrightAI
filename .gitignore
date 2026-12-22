@@ -1,0 +1,45 @@
+# Backup folders
+/camera_switch_backup_before_front_camera/
+/SignBright_AI_Android_Studio_before_signbright_patch/
+
+# Python AI and ML
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# Android Studio
+.idea/
+*.iml
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# VS Code
+.vscode/
+
+# Security
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+/SignBright_AI_Android_Studio/listOf(
+/PakSign/data/*.npz

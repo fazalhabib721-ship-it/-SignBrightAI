@@ -1,0 +1,31 @@
+{
+  "accepted": 2294,
+  "rejected": 85,
+  "counts": {
+    "assalam-o-alaikum": 120,
+    "bring": 122,
+    "doctor": 79,
+    "donttouch": 102,
+    "door": 104,
+    "excuseme": 120,
+    "goodbye": 121,
+    "goodmorning": 101,
+    "hello": 121,
+    "help": 80,
+    "hungry": 80,
+    "mine": 101,
+    "mobile_phone": 102,
+    "need": 82,
+    "nothing": 38,
+    "thankyou": 120,
+    "water": 120,
+    "we": 102,
+    "welldone": 102,
+    "where": 101,
+    "who": 80,
+    "you": 102,
+    "come": 33,
+    "give": 30,
+    "want": 31
+  }
+}

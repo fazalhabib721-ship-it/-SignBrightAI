@@ -1,0 +1,11 @@
+test_all_classes (test_model.Tests.test_all_classes) ... ok
+test_database_contract (test_model.Tests.test_database_contract) ... ok
+test_invalid (test_model.Tests.test_invalid) ... ok
+test_parity (test_model.Tests.test_parity) ... ok
+test_split (test_model.Tests.test_split) ... ok
+test_sql_vocabulary (test_model.Tests.test_sql_vocabulary) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 6.213s
+
+OK

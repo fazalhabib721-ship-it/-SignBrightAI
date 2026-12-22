@@ -1,0 +1,1 @@
+Flutter runs local Logistic Regression with exported scaler folded into coefficients. Supabase provides authentication, vocabulary and user-isolated history. See START_HERE.md for setup and camera limitations.

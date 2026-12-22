@@ -1,0 +1,7 @@
+{
+  "samples": 459,
+  "agreement": 1.0,
+  "max_probability_difference": 1.2882796690538711e-07,
+  "accuracy": 0.9782135076252724,
+  "note": "Python reproduction of Dart arithmetic; Dart runtime not tested"
+}

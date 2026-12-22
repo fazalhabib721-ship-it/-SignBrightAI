@@ -1,0 +1,32 @@
+{
+  "validation": [
+    {
+      "model": "Random Forest",
+      "accuracy": 0.9727520435967303,
+      "macro_f1": 0.9726521426286132,
+      "fit_seconds": 0.9569889639999474
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.9346049046321526,
+      "macro_f1": 0.9341806631508056,
+      "fit_seconds": 2.684973986999921
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9809264305177112,
+      "macro_f1": 0.9782247217108697,
+      "fit_seconds": 2.94756009799994
+    },
+    {
+      "model": "KNN",
+      "accuracy": 0.9073569482288828,
+      "macro_f1": 0.9023668483213801,
+      "fit_seconds": 0.23149064399990493
+    }
+  ],
+  "winner": "Logistic Regression",
+  "selected": "Logistic Regression",
+  "test_accuracy": 0.9782135076252724,
+  "test_macro_f1": 0.9744701423825498
+}
